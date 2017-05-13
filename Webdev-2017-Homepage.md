@@ -1,13 +1,10 @@
-Hello! I am an undergrad doing CS with Cyber Ops at Northeastern University from Singapore. 
+Welcome to my Webdev 2017 Homepage! 
 
-I have previously worked on a web app as a side project called PrintOnTheGo that retrieves the user's location and suggests the nearest working printer. 
+I am Sai Sujitha, a 3rd year undergraduate at Northeastern University from Singapore. I am currently pursuing a BS in Computer Science with a concentration in Cyber Operations at Northeastern University. I had previously developed a web-app called PrintOnTheGo at hackMIT using Javascript, Html, CSS and Google Maps API. The functionality of the web-app was to locate the user and find out the nearest available printer on Campus and to send notifications to the maintenance team when a printer stopped working. The purpose of this repository is for the summer 1 2017 WebDev class.
 
-The purpose of this repository is for the summer 1 2017 WebDev class.
-
-Links for:
-1. [Site hosted on Heroku](https://sujitha-webdev.herokuapp.com/)
-2. [Project](https://sujitha-webdev.herokuapp.com/project/index.html)
-3. [Assignment](https://sujitha-webdev.herokuapp.com/assignment/index.html)
+* [Site hosted on Heroku](https://sujitha-webdev.herokuapp.com/)
+* [Project](https://sujitha-webdev.herokuapp.com/project/index.html)
+* [Assignment](https://sujitha-webdev.herokuapp.com/assignment/index.html)
 
 
 
