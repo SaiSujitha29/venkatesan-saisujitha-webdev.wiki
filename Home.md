@@ -1,1 +1,0 @@
-Hi, Im an undergraduate at Northeastern 
