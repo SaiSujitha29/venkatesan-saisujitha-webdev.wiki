@@ -4,4 +4,4 @@ Project Idea
 I propose a solution by providing the platform which helps us narrow down our possible choices from the countless movies. The application will also support communication with other users to follow their ratings, reviews and suggest similar movies. This would be a useful feature since reading a movie review from a user with similar movie taste has a possibility of relating more than others. Following fellow users would mean that movies they have recently watched would show up in your news feed that could possibly be your next one! 
 
 API
-  I will be using the Movie Database (TMDb) I found in programmable web 
+  I will be using The Movie Database (TMDb) I found in programmable web [TMDb](https://www.programmableweb.com/api/movie-database-tmdb)
