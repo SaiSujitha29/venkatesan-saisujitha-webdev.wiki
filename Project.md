@@ -25,7 +25,63 @@
 3. Write, edit, delete posts about their upcoming movies, either a text, photo or video.
 4. View other posts and reviews
 
+(At least) Three goals “Admin Users” could accomplish using our website:
+1. Perform the CRUD operations on users, posts, and reviews.
+2. Search movies in the database and navigate to the details page
+3. Write, edit, delete posts OR reviews, as well as look at other users’ reviews and posts
 
+(At least) Three goals “Anonymous Users” could accomplish using our website:
+1. Search movies in the database and navigate to the details page
+2. SEE (not write) reviews and posts from logged in users
+3. Get an idea of whether or not they want to register as a user
 
-### 1. **Users their Goals and Relations with the other objects**
-  The users should be able to communicate with other users, follow actors or other users who have similar movie tastes. They should also be contributing to the site by writing their own share of reviews to the movies they have watched. A possible addition could be that the number of review they can see would depend on their active status and contributions to the page. So, there could be incentives as to providing good reviews and having a high follower number. Users are not only restricted to following other users, they could also follow actors to have their home feed updated when their favorite actor has a new movie. Anonymous user on the other hand will have relation with the movie and the reviews. They would have a restricted number of reviews they could read and not be able to save their search options. They would only be able to see a user's profile and not be able to follow them. Admins on the other hand will have access to view all the current users in the application and be able to create and delete users and their limitations in accessing the application.
+(At least) Two possible relations a “Reviewer” could have include:
+1. Follow another “Reviewer” or “Celebrity”
+2. View a “Celebrity” post about a particular movie, and navigate to their public profile
+
+(At least) Two possible relations a “Celebrity” could have include:
+1. Follow another “Reviewer” or “Celebrity”
+2. View a “Reviewer” review about a movie they were perhaps in, and navigate to their public profile
+
+(At least) Two possible relations an “Admin User” could have include:
+1. Create, delete, update “Reviewer”
+2. Create, delete, update “Celebrity”
+3. View a “Reviewer’s” review or a “Celebrity’s” and navigate to their public profile
+
+(At least) Two possible relations a “Anonymous User” could have include:
+
+1. View a “Reviewer” review about a movie they were perhaps in, and navigate to their public profile
+2. View a “Celebrity” review about a movie they were perhaps in, and navigate to their public profile
+
+(At least) Two possible relations a “Reviewer” could have with domain objects include:
+
+1. Create, update, and delete a “review” and publish it to a particular movie details page and their profile page
+2. Searches “movies” to find movies to review, look at another Reviewer’s “reviews”, or to see Celebrity “posts” about movies
+
+(At least) Two possible relations a “Celebrity” could have with domain objects include:
+
+1. Create, update, and delete a “post” and publish it to a particular movie details page and their profile page
+2. Create, update, and delete a “review” and publish it to a particular movie details page and their profile page
+3. Searches “movies” to find movies to review, look at Reviewer’s “reviews”, or to see other Celebrity “posts” about movies
+
+(At least) Two possible relations an “Admin User” could have with domain objects include:
+
+1. Create, update, and delete a “post” and publish it to a particular movie details page and their profile page
+2. Create, update, and delete a “review” and publish it to a particular movie details page and their profile page
+3. Searches “movies” to find movies to review, look at Reviewer’s “reviews”, or to see other Celebrity “posts” about movies
+4. Create, update, and delete the “posts” and “reviews” of “Reviewers”and “Celebrities”
+
+(At least) Two possible relations a “Anonymous User” could have with domain objects include:
+1. Searches “movies” in database
+2. Find “reviews” and “posts” about a particular movie
+
+### 1. **Domain to domain relationships:**
+1. A Movie has 0-many Reviews
+2. A Movie has 0-many Posts
+3. A Reviewer has 0-many Reviews
+4. A Celebrity has 0-many Posts, Reviews
+5. An Admin has 0-many Posts, Reviews
+6. A Reviewer, Admin, Celebrity have 0-many Followers, Following
+
+* A Reviewer, Celebrity, Admin reviews many movies and a movie is reviewed by many Reviewers, Celebrities, Admins
+* A Celebrity, Admin posts about many movies and a movie is posted about by many Celebrities, Admins
